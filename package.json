@@ -1,0 +1,23 @@
+{
+  "name": "office_mate",
+  "version": "1.0.0",
+  "description": "Office companion with Pomodoro timer and end-of-work countdown",
+  "main": "src/index.js",
+  "bin": {
+    "office_mate": "./bin/office_mate.js"
+  },
+  "scripts": {
+    "terminal": "node bin/office_mate.js --terminal",
+    "browser": "node bin/office_mate.js --browser",
+    "start": "node bin/office_mate.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "express": "^4.18.2",
+    "open": "^8.4.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "license": "MIT"
+}
